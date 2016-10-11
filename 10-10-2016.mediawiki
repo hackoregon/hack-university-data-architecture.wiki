@@ -4,7 +4,7 @@ How does potential liability work for volunteers?  project leads?  Hack Oregon o
 
 Will be integrating/upgrading the [http://www.civicapps.org/ Civic Apps] site via Hack Oregon project work.  How to accomplish this?
 
-How can we use/deploy [http://dat-data.com/ DAT] most effectively?
+How can we use/deploy [http://dat-data.com/ Dat] most effectively?
 
 Need Data Governance Policy
    Data Classification
