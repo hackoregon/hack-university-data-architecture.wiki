@@ -2,19 +2,52 @@ Observations about the Hack Oregon Education project 2016
 
 Repo:  https://github.com/hackoregon/education-data
 
-With reception of data: 
+Data Reception and Initial Processing
 
 CSVs generally
-Possible Improvement:  Have 'Data Gatherer' Team to work with organizations on export (format, conventions for data naming, data dictionary creation, etc)?
+Improvement:  Have 'Data Gathering' Team to work with source orgs on export format, conventions for data naming, data dictionary creation, etc.   
 
 Multiple files with sometimes overlapping, sometimes not overlapping column names.   Sometimes needed to consult with Cat or with others that provided data for meaning of filenames, column names.
-Possible Improvement:  Some sort of data dictionary creation as pre-process?
+Improvement:  Some sort of data dictionary creation as pre-process?
 
-Data Cleaning took several rounds:   No tools (other than python code) to clean data...e.g. consistent handling of 'missing values' was difficult and required coordination.   Difficult to parallelize among multiple volunteers.   
-Possible Improvement:  Process and approach for receiving, documenting, cleaning data prior to import to db (if that is target)
+Data Cleaning, Organization
+
+Data Cleaning took several rounds:   No tools (other than python code) to clean data...e.g. consistent handling of 'missing values' was difficult and required coordination.   Difficult to parallelize.   
+
+Improvement:  Process and approach for receiving, documenting, cleaning data prior to import to db (if that is target).  
+Improvement:   Parallelize data cleaning through specific roles
+
+Column Names:   In some cases had to rename columns (e.g. for SQL or for consistency across files)
+
+Possible Improvement:  Work with data supplier for column name consistency and conventions.
 
 No documentation for tools to download/install/configure for use with Hack Oregon.  
-Possible Improvement:   Create an initial set of tools to do 'data cleaning'.   
+Possible Improvement:   Create an initial set of tools and/or processes/best practices to do 'data cleaning'.   
+
+Database Creation
+
+Had no access to shared/networked database.   Created SQLLite db.
+
+Possible Improvement:   Hack Oregon 'development' databases (e.g. Postgres) that can be shared but restricted to team, don't create danger of making data available prematurely.   
+
+Data Analysis
+
+We did fine with Python, R, and the Jupyter (with R kernel).   
+
+Possible Improvement:   Jupyter installation and config (R kernel) was easier or unnecessary (e.g. because of Hack Oregon Jupyter service)?
+
+Team and Process
+
+Had 'Data Science Team' and 'Application Team'.  This worked ok, but it didn't balance the efforts among all team members very well.   i.e. the Data Science team was very busy early on, and the Application Team  was very busy late in the process.   
+
+Possible Improvement:   Define and overall arc for the project that has (e.g.) everyone participating in the Data Reception, Data Cleaning, Database Creation, Analysis
+
+Had to define our roles based upon own skills/experiences and project needs.
+
+Improvement:   Describe the arc of project activities at beginning (e.g. data reception, data cleaning, input, analysis, understanding, story creation, ui/product development
+
+
+
 
 
 
