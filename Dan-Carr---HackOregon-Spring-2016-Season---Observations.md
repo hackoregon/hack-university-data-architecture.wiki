@@ -11,7 +11,7 @@
   - [Education] (https://github.com/hackoregon/programmingforprogress-frontend)
   - [CropCompass Front End] (https://github.com/hackoregon/cropcompass-ui)
   - [CropCompass Back End] (https://github.com/hackoregon/cropcompass-ui)
-  - Campaign Finance - Where's the repo
+  - Campaign Finance - Where's the repo?
   - Plot PDX - Where's the repo?
 
 * Infrastructure Arrangements
