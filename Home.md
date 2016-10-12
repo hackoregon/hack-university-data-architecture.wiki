@@ -12,3 +12,4 @@ If you don't have experience on a Hack Oregon project then either a) use some ot
 * [[Scott Lewis]]
 * [Dan Carr](https://github.com/hackoregon/hack-university-data-architecture/wiki/Dan-Carr----Last-Season-Observations)
 * [[Danny Hendrix]]
+* [[Zak Kent]]
