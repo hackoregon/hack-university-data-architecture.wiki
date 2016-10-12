@@ -3,7 +3,7 @@
 * Disparate deployment processes and toolchains
   - Hunger -> React -> No backend -> No automated deploy
   - Education -> React -> No backend -> No automated deploy
-  - Cropcompass -> React -> Django/Rest backend -> Ansible automated backend deploy (Ansible)
+  - Cropcompass -> React -> Django/Rest backend -> Ansible automated backend deploy 
   - Campaign Finance -> No visibility into deploy
   - Plot PDX -> No visibility into deploy and back-end infrastructure
 * Standardization and Visibility
@@ -22,6 +22,17 @@
 * Late integration and deployments
   - Freakout at last moment to get deploys done
   - Manual steps to release
+
+### My Opinionated Improvement Backlog
+* Develop onboarding guides (desktop, toolchain...)
+* Develop minimal standards docs e.g. coding, tools, workflow
+* Develop hackoregon reference architecture (front end, back end, etl)
+* Develop standard CI/CD toolchain by application pattern (front end only, full-stack)
+* First delivery for every project is scaffolding and build workflow that deploys to AWS
+* Develop minimal data governance policies. e.g data classification, PII scrubbing, secure storage
+* Develop minimal security program (secure coding standards, security standards)
+* Introduce some amount of unit testing standards e.g smoke tests prior to deploy
+* Developer containerization strategy and standards that work with wide variety of desktops and OSes
 
 ### Links to current deployment automation
 * [Ansible - Application Provisioning ](https://github.com/hackoregon/application-provisioning)
