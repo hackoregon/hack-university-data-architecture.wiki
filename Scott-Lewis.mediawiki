@@ -1,4 +1,4 @@
-Observations about the Education Hack Oregon project 2016
+Observations about the Hack Oregon Education project 2016
 
 Repo:  https://github.com/hackoregon/education-data
 
