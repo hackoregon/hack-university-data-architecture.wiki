@@ -1,0 +1,26 @@
+
+I haven’t participated in a complete season of a Hack Oregon project yet. I’ve spoken with my fellow classmates briefly about some of the previous projects and will do my best to summarize a few areas of possible improvement below.  
+
+## Gathering/processing data: 
+
+    * creating a uniform process to clean data when received 
+    * maybe writing some sort of best practices documentation for groups to follow 
+
+## Database/organization: 
+
+    * have databases for each project accessible to other projects with shared needs/interest
+    * have standard practices in place for how data is organized and stored       	
+    * maybe have data remotely accessible so it can be easily shared amongst teams (possible security concerns with this?)
+
+## Front-end: 
+
+    * define standard practices for how we will structure our React projects 
+
+## Teams/organization: 
+
+    * write documentation that covers an outline of the structure we would like all projects to follow  
+    * make documentation specific to whatever tools we adopt and explain how they work together so less experienced members of a project are able to make meaningful contributions 
+    * possibly have all team leads meet every couple of weeks to make sure everyone is following similar guidelines in the organization of their projects
+    * having a person on each team responsible for organizing the less demanding work and giving less experienced team members a chance to take on that work with guidance 
+    * getting all team members involved in the building of the underlying project structure early on so there is less down time for different parts of the team throughout the project season 
+    * maybe create Hack Oregon wide Slack channel that splits people up based on technical expertise, encouraging people to seek help from others across team lines 
