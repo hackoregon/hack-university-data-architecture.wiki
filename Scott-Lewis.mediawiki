@@ -12,5 +12,8 @@ Improvement:  Some sort of data dictionary creation as pre-process?
 Data Cleaning took several rounds:   No tools (other than python code) to clean data...e.g. consistent handling of 'missing values' was difficult and required coordination.   Difficult to parallelize among multiple volunteers.   
 Improvement:  Process and approach for receiving, documenting, cleaning data prior to import to db (if that is target)
 
+No documentation for tools to download/install/configure for use with Hack Oregon.  
+Improvement:   Create an initial set of tools to do 'data cleaning'.   
+
 
 
