@@ -33,6 +33,7 @@
 * Develop minimal security program (secure coding standards, security standards)
 * Introduce some amount of unit testing standards e.g smoke tests prior to deploy
 * Developer containerization strategy and standards that work with wide variety of desktops and OSes
+* Data quality
 
 ### Links to current deployment automation
 * [Ansible - Application Provisioning ](https://github.com/hackoregon/application-provisioning)
