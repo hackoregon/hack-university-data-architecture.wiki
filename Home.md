@@ -9,7 +9,5 @@ Create a page that records your observations about previous Hack Oregon projects
 
 If you don't have experience on a Hack Oregon project then either a) use some other project that you are familiar with (hopefully open source/open data); b) Talk with some other previous Hack Oregon project team member;  c) Use some other project that you participated in.
 
-[[Scott Lewis]]
-
-add your link here...
+* [[Scott Lewis]]
 * [Dan Carr](https://github.com/hackoregon/hack-university-data-architecture/wiki/Dan-Carr----Last-Season-Observations)
