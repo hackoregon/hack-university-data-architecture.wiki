@@ -2,3 +2,15 @@ Observations about the Education Hack Oregon project 2016
 
 Repo:  https://github.com/hackoregon/education-data
 
+With reception of data: 
+
+CSVs generally
+
+Multiple files with sometimes overlapping, sometimes not overlapping column names.   Sometimes needed to consult with Cat or with others that provided data for meaning of filenames, column names.
+Improvement:  Some sort of data dictionary creation as pre-process?
+
+Data Cleaning took several rounds:   No tools (other than python code) to clean data...e.g. consistent handling of 'missing values' was difficult and required coordination.   Difficult to parallelize among multiple volunteers.   
+Improvement:  Process and approach for receiving, documenting, cleaning data prior to import to db (if that is target)
+
+
+
