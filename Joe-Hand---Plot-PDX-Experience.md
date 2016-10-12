@@ -28,10 +28,10 @@ There was already existing infrastructure in place when I started. Even as an ex
 
 The repos we used:
 
-https://github.com/hackoregon/urbandev-etl
-https://github.com/hackoregon/urbandev-frontend-2016
-https://github.com/hackoregon/urbandev-experiments
-https://github.com/hackoregon/urbandev-vagrant
-https://github.com/hackoregon/urbandev-frontend
-https://github.com/hackoregon/urbandev-backend
-https://github.com/hackoregon/urbandev-docker
+* https://github.com/hackoregon/urbandev-etl
+* https://github.com/hackoregon/urbandev-frontend-2016
+* https://github.com/hackoregon/urbandev-experiments
+* https://github.com/hackoregon/urbandev-vagrant
+* https://github.com/hackoregon/urbandev-frontend
+* https://github.com/hackoregon/urbandev-backend
+* https://github.com/hackoregon/urbandev-docker
