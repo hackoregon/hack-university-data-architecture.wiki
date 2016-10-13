@@ -2,7 +2,7 @@ Home page for the Hack University 2016 Strategic Open Data Architecture Course
 
 ## Meeting Notes
 
-*[[10/10/2016]]
+[[10/10/2016]]
 
 ## Task for 10.12.2016
 
