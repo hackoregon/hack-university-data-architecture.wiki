@@ -15,3 +15,4 @@ If you don't have experience on a Hack Oregon project then either a) use some ot
 * [[Danny Hendrix]]
 * [[Zak Kent]]
 * [Joe Hand](https://github.com/hackoregon/hack-university-data-architecture/wiki/Joe-Hand---Plot-PDX-Experience)
+* [[David Daniel]]
