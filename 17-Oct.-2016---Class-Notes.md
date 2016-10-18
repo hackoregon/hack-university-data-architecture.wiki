@@ -42,6 +42,9 @@
     * The two processes overlap but the data flow needs to be able to happen continuously.
 * From here, we would come up with project workflow but also the overarching goal for data flow.
 * Project for this class would be to create data flow for all Hack Oregon projects.
+
+### Nike Data Flow
+
 * Reviewing example Nike data flow diagram from Hugo.
     * Many data sources
     * One service to go from outside firewall to inside firewall
