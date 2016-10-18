@@ -28,6 +28,9 @@ A running compendium of links that might be of interest to the class
 * [AWS Docker Data Center Reference Arch](https://s3.amazonaws.com/quickstart-reference/docker/latest/doc/docker-datacenter-on-the-aws-cloud.pdf)
 * [Docker on AWS](https://d0.awsstatic.com/whitepapers/docker-on-aws.pdf)
 
+### CloudFoundry/Bluemix
+* [Dan's Bluemix DevOps Services Demo](https://www.youtube.com/watch?v=4d5YXegbVZU)
+
 
 
 
