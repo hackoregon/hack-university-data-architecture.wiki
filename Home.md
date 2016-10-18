@@ -4,6 +4,8 @@ Home page for the Hack University 2016 Strategic Open Data Architecture Course
 
 [[10/10/2016]]
 
+[[10.12.16]]
+
 ## Task for 10.12.2016
 
 Create a page that records your observations about previous Hack Oregon projects in which you have participated.  What went well, what didn't go as well.   How could your experience on the project have been improved?  What tools, services, process, policy infrastructure would have made the project more effective?   What things went well and should be replicated in new projects?
