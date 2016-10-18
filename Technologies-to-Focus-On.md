@@ -9,8 +9,8 @@
 #### Possible Technologies to Focus on:
 
 * Hadoop
-* AWS
-* BLuemix
+* AWS - **Dan Carr**
+* Bluemix - **Dan Carr** [My Bluemix DevOps Services Video](https://www.youtube.com/watch?v=4d5YXegbVZU)
 * Jupyter, RStudio, Other data science tools
 * SQL - Postgres, PostGIS, External Data Sources
 * Container tech
@@ -20,7 +20,7 @@
 * API Tooling
 * GIS/QGIS/ArcMap
 * [Dat](http://dat-data.com) - Joe Hand to present
-* Ansible
+* Ansible - **Dan Carr**
 
 #### Data Flow
 
