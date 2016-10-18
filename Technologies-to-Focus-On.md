@@ -4,6 +4,7 @@
 * In advance, have time to prepare for discussion. 
 * For each technology, ask one of students to present a technology they are familiar with or want to learn.
 * Continue to expand list, as necessary. We can start to structure into syllabus and each piece of the data flow.
+* Feel free to mark a technology you'd like to present on.
 
 #### Possible Technologies to Focus on:
 
@@ -18,7 +19,7 @@
 * REST
 * API Tooling
 * GIS/QGIS/ArcMap
-* [Dat](http://dat-data.com)
+* [Dat](http://dat-data.com) - Joe Hand to present
 * Ansible
 
 #### Data Flow
