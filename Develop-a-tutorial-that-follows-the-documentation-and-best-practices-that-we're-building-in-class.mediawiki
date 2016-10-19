@@ -1,0 +1,14 @@
+It could be helpful to develop a beginner level tutorial that goes alongside any documentation we might create as a class. The main focus of the tutorial should be on the processes we would like to see used in Hack Oregon projects. This tutorial could also be used as a less difficult entry point for students in Hack University classes who wish to contribute to a project during the season. By completing this tutorial a team member would ideally have a basic understanding of all the steps that go into building a project. 
+
+Below are rough ideas about what a beginner level tutorial should cover: 
+* A broad beginner level explanation of why each process is needed for a Hack Oregon project  
+* Complete documentation on setup of tutorial  
+* Examples of each step and how it should be completed  
+* Have the difficulty of the tutorial scale to user ability 
+* Focus mainly on process and not a final product 
+* Cover some of the more simple tasks (data cleaning, etc.) that less experienced people on teams may be tasked with 
+
+Other thoughts: 
+* Using Hack University teachers as possible resources to help build this tutorial 
+* Looking for existing Hack Oregon data that could be used in this process
+* Using materials(datasets, tools, etc) that mirror what a team usually encounters during a project build 
