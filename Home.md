@@ -14,6 +14,7 @@ Produce a 1-page (maximum) project proposal.  The project should be something th
 
 * [Scott Lewis](https://github.com/hackoregon/hack-university-data-architecture/wiki/Scott-Lewis----Project-Proposal) - Document Initial Toolchain Setup/Configuration/Provisioning by Project Role.
 * [Lindsay Mico](https://github.com/hackoregon/hack-university-data-architecture/wiki/Lindsay-Mico---GIS-Project-Outline) - GIS Processes and Tools
+* [Joe Hand](https://github.com/hackoregon/hack-university-data-architecture/wiki/Joe-Hand---Project-Proposal) - Dat File Pipeline + Documentation Standards/Tools 
 
 ---
 
