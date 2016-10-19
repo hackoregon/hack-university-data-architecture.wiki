@@ -1,0 +1,4 @@
+When a Hack Oregon project gets started, it's consistently a challenge for volunteers to install, configure/provision, learn, and become productive with the open source tools and services needed to contribute.  This is especially true because different roles (e.g. UI designer/developer vs. data scientist) require overlapping but somewhat different tool chains, and all the volunteers have different experiences with multiple frameworks, languages, services, and tools.
+
+My proposal is to document the required steps for installing, configuring/provisioning and learning needed for a new Hack Oregon volunteer.   This will be broken down by a small (< 5) set of initial roles (e.g. 'UI developer', 'Data Analyst', 'Web developer', 'DB Hacker', etc).   The focus will start on improving/easing the on-boarding of new volunteers, but also move to incorporate tools and services associated with continuous integration, release engineering, and deployment.
+
