@@ -21,6 +21,9 @@ Currently the HackOregon project lacks a standard development lifecycle that sup
 * GitHub - Free for public projects
 * Travis CI - Free for public projects
 * Docker - OpenSource
-* AWS EC2 Container Service (consumption-based pricing)
+* AWS EC2 Container Service (ECS) - consumption-based pricing
+* AWS Relational Database Services (RDS) - consumption-based pricing
+* DynamoDB noSQL DB - consumption-based pricing
+
 
 
