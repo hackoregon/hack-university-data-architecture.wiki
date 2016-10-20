@@ -6,6 +6,7 @@
 * empowering that same group to productively direct their energy, throughout the lifecycle of the project
 * share organizational efforts across projects, rather than duplicating them for each
 * using everyone's energies in an efficient way, by relying on self-serve documentation, rather than requiring highly-available visionary volunteers for each project
+* provide "hooks" for other points of documentation (eg the generic data flow diagram, by hugo)
 
 ## Proposal
 
