@@ -16,8 +16,8 @@ Currently there are different React projects but no uniform structure. The best 
   - should become the place for custom visualizations to land
   - future data visualization classes should contribute here
   
-##### Testing guidelines
-  - almost no testing so far
+#### Testing guidelines
+  - establish some testing guidelines and examples to follow as there's almost no testing so far
 
 ### Non-React project guidelines
 When a project decides not to use React, there should be some guidelines to follow so there is consistency and we have the ability to utilize their code, and vice versa. Utilities, libs etc should be shared. As a stretch goal, these should be addressed as well.
