@@ -31,3 +31,4 @@ If you don't have experience on a Hack Oregon project then either a) use some ot
 * [[Zak Kent]]
 * [Joe Hand](https://github.com/hackoregon/hack-university-data-architecture/wiki/Joe-Hand---Plot-PDX-Experience)
 * [[David Daniel]]
+* [Dan Carr](https://github.com/hackoregon/hack-university-data-architecture/wiki/Project-Proposal:-Continuous-Integration-Pipeline-Template(s))
