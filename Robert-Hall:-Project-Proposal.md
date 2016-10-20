@@ -1,4 +1,4 @@
-# Project Proposal: Milestone Diagrams -- Generic High-Level and Templated Lower-Level
+# Milestone Diagrams: Generic High-Level and Templated Lower-Level
 
 ## Goals
 
