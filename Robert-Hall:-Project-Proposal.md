@@ -11,3 +11,8 @@
 
 * produce a generic high-level project milestone diagram, showing milestone dependencies
 * produce a templated lower-level per-project diagram, breaking out each milestone from the high-level diagram
+
+## Ideas and Questions
+
+* are diagrams useful on their own? do we need checklists?
+* what format should these diagrams live in? two formats: presentation vs editable?
