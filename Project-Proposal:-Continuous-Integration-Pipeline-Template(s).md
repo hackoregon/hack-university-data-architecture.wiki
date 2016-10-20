@@ -23,7 +23,7 @@ Currently the HackOregon project lacks a standard development lifecycle that sup
 * Docker - OpenSource
 * AWS EC2 Container Service (ECS) - consumption-based pricing
 * AWS Relational Database Services (RDS) - consumption-based pricing
-* DynamoDB noSQL DB - consumption-based pricing
+* AWS DynamoDB noSQL DB - consumption-based pricing
 
 
 
