@@ -1,6 +1,6 @@
 ## File Data Sharing
 
-In previous Hack Oregon projects, files were shared in many many ways. But none of them could be automatically repeated if the file was updated. Using [Dat](http://dat-data.com) (Disclaimer: I work there) I'd like to make file sharing from the City of Portland a task that can happen once and be updated without manual intervention. 
+In previous Hack Oregon projects, files were shared in many many ways. But none of them could be automatically repeated if the file was updated. Using [Dat](http://dat-data.com) (Disclaimer: I work on Dat full time) I'd like to make file sharing from the City of Portland a task that can happen once and be updated without manual intervention. 
 
 Dat already has the infrastructure for sharing files across locations. We need to build tools to ingest data to other services on top of that. For example, a city employee is managing & updating a spreadsheet shared over Dat. I'd like to have tools for that spreadsheet, whenever updated, to be validated, cleaned, and uploaded to the Hack Oregon data storage(?). 
 
