@@ -1,4 +1,4 @@
-# Project Proposal
+# Project Proposal: Milestone Diagrams -- Generic High-Level and Templated Lower-Level
 
 ## Goals
 
@@ -9,5 +9,5 @@
 
 ## Proposal
 
-* produce a generic and high-level project milestone diagram, showing milestone dependencies
-* produce a template for per-project diagrams, showing more details than the higher-level diagram
+* produce a generic high-level project milestone diagram, showing milestone dependencies
+* produce a templated lower-level per-project diagram, breaking out each milestone from the high-level diagram
