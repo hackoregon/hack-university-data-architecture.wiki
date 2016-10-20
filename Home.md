@@ -16,7 +16,7 @@ Produce a 1-page (maximum) project proposal.  The project should be something th
 * [Lindsay Mico](https://github.com/hackoregon/hack-university-data-architecture/wiki/Lindsay-Mico---GIS-Project-Outline) - GIS Processes and Tools
 * [Joe Hand](https://github.com/hackoregon/hack-university-data-architecture/wiki/Joe-Hand---Project-Proposal) - Dat File Pipeline + Documentation Standards/Tools 
 * [Zak Kent](https://github.com/hackoregon/hack-university-data-architecture/wiki/Develop-a-tutorial-that-follows-the-documentation-and-best-practices-that-we're-building-in-class) - Beginner level tutorial of Hack Oregon best practices
-* [Dan Carr](https://github.com/hackoregon/hack-university-data-architecture/wiki/Project-Proposal:-Continuous-Integration-Pipeline-Template(s))
+* [Dan Carr](https://github.com/hackoregon/hack-university-data-architecture/wiki/Project-Proposal:-Continuous-Integration-Pipeline-Template(s)) - Standard CI/CD pipeline scaffolding
 
 ---
 
