@@ -15,7 +15,7 @@ Data
 - Cat is going to get us to the right City people so we should be able to view at least some of our data by Friday
 - We could use whatever data we have to get a jump on the data flow architecture that the rest of the teams can use
 
-**It would useful to have tutorials on Postgres setup, DAT setup, and Jupyter setup relatively soon.**
+**It would useful to have tutorials on Postgres setup, Dat setup, and Jupyter setup relatively soon.**
 
 Other notes/ideas:
 
