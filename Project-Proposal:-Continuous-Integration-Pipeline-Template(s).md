@@ -7,7 +7,7 @@ Currently the HackOregon project lacks a standard development lifecycle that sup
 * Industry best practices - Exposes junior team members to leading software engineering practices used in the workplace
 
 ### Proposed Workflow and Delivery Pipeline 
-#### React Frontend CI/CD Pipeline
+#### React Frontend Pipeline
 ![](https://github.com/hackoregon/hack-university-data-architecture/blob/master/devops/frontendpipeline.png)
 
 #### Backend Pipeline
