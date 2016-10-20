@@ -16,3 +16,8 @@
 
 * are diagrams useful on their own? do we need checklists?
 * what format should these diagrams live in? two formats: presentation vs editable?
+* how about tracking progress?
+    * is this important and useful to the majority of people?
+    * what's a good way to keep the overhead low?
+    * what's a good way to mark each milestone as "done", per project?
+    * what's a good way to tie these high-level milestones to lower-level tasks?
