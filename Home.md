@@ -8,7 +8,7 @@ Home page for the Hack University 2016 Strategic Open Data Architecture Course
 
 [10/17/2016](https://github.com/hackoregon/hack-university-data-architecture/wiki/17-Oct.-2016---Class-Notes)
 
-[Meeting-Notes-2016-10-19](10.19.16)
+[10.19.16](Meeting-Notes-2016-10-19)
 
 ## Task for 10.19.2016
 
