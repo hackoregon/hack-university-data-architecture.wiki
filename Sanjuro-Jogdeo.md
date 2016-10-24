@@ -1,6 +1,7 @@
 ## Two potential projects
 
 ### Project handoff and volunteer turnover
+Some patterns from previous Hack Oregon cycles:
 1. Historically, HO projects tend to be born and die within one cycle. This means they are not well documented and not cleaned up after the rush before presentation night.
 2. Ugly hacks are used to get ready for presentation night and these generally aren't corrected afterward.  Presentation night usually marks the end of the project.
 3. Team members _within_ a cycle are often coming and going, but this is particularly true _between_ cycles. This means constant on-boarding and transition.
