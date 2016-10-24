@@ -1,4 +1,4 @@
-# Two potential projects
+## Two potential projects
 
 ### Project handoff and volunteer turnover
 1. Historically, HO projects tend to be born and die within one cycle. This means they are not well documented and not cleaned up after the rush before presentation night.
