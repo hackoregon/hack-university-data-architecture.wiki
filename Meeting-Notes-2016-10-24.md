@@ -10,13 +10,13 @@ We need to have a technology stack that we’d like people to start with, includ
 ## Core Stack
 (Names in parens are people who agreed to work on the install instructions)
 
-# On Vagrant
+### On Vagrant
 Anaconda / Python
 vagrant/virtualbox
 postgres (gis, quantum gis)
 jupyter / jupyterhub (R and python) (Scott and Sanjuro)
 
-## Native install
+### Native install
 linux - (Ed)
 mac - (Danny)
 windows
