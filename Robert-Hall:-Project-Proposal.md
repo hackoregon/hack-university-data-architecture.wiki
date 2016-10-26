@@ -24,3 +24,8 @@
     * what's a good way to tie these high-level milestones to lower-level tasks?
 * answer the "is this descriptive or prescriptive?" question
     * intended to help when questions are asked, but not get in the way when project requirements seem to point in another direction
+
+
+## Diagrams
+
+![High-Level Milestones](https://cdn.rawgit.com/wiki/hackoregon/hack-university-data-architecture/milestone-diagram.svg)
