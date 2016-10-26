@@ -21,6 +21,7 @@ Produce a 1-page (maximum) project proposal.  The project should be something th
 * [Joe Hand](https://github.com/hackoregon/hack-university-data-architecture/wiki/Joe-Hand---Project-Proposal) - Dat File Pipeline + Documentation Standards/Tools 
 * [Zak Kent](https://github.com/hackoregon/hack-university-data-architecture/wiki/Develop-a-tutorial-that-follows-the-documentation-and-best-practices-that-we're-building-in-class) - Beginner level tutorial of Hack Oregon best practices
 * [Dan Carr](https://github.com/hackoregon/hack-university-data-architecture/wiki/Project-Proposal:-Continuous-Integration-Pipeline-Template(s)) - Standard CI/CD pipeline scaffolding
+* [Danny Hendrix / Kyle Joecken](https://github.com/hackoregon/hack-university-data-architecture/wiki/Proposal:-Data-Cleaning-and-Documenting-Documentation) - Data Cleaning and Documenting 
 
 ---
 
