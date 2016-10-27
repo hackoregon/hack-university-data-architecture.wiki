@@ -13,6 +13,7 @@ The scripts live in the repository <https://github.com/hackoregon/linux-laptop-s
 4. Type `./1core`. This will install a few core utilities, including `git` and `vim`. It will also install the Python utility `virtualenvwrapper`, which allows isolating Python applications in named virtual environments.
 
 5. As I noted above, the scripts are modular - you only need to install what you're going to use. Roughly, by task:
+    * Git Large File Storage: we used this last year for Crop Compass. Note that GitHub charges money for both storage and download bandwidth for this, so be careful! If you need it, type `./git-lfs`.
     * Data science: Install the `jupyter` package by typing `./jupyter`. This will create a Jupyter notebook Python 3 virtualenv. To run it, type
         ```
         workon jupyter
@@ -37,3 +38,4 @@ The scripts live in the repository <https://github.com/hackoregon/linux-laptop-s
 ## Todo
 1. Front-end tools: I'm not a front-end person so I have no idea what we'll need there. If there's something you want, file an issue and I'll add it.
 2. Django: The last I heard we'll be using Django for some projects. I am working through <https://www.amazon.com/Mastering-Django-Core-Complete-Guide-ebook/dp/B01KR6F4Z2> and can easily add install scripts if anyone wants them.
+3. Anaconda: If we decide we're using it, I'll add an installer script, although it's easy to install from the web.
