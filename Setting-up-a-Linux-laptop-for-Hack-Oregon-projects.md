@@ -20,3 +20,9 @@ The scripts live in the repository <https://github.com/hackoregon/linux-laptop-s
         ```
 
         A browser will open with the Jupyter notebook web app.
+    * Database / SQL: Install PostgreSQL by typing `./postgres`. This will install PostgreSQL and PgAdmin3 and create a PostgreSQL super-user with the same user ID as your Linux user ID. It will also create a database with that name.
+    * R platform: I don't know how much we'll be doing in R; Python 3 appears to be the language of choice for Hack Oregon data science work. But I'm a long-term R user and I've included a complete R environment including the latest RStudio preview release desktop and server. To install it, type `./R-platform`.
+
+        This will take a long time to run. The biggest piece is the entire LaTeX toolchain - `texlive-full`. So if you're not using R, don't install this.
+    * GIS: Type `./gis` to install the GIS packages. This script will execute `postgres` first. Then it will install PostGIS, Q(uantum)GIS and GRASS. There are also many Python and R GIS packages available; if you need one, open an issue and I'll add it to the scripts.
+    * vagrant: If you're making or using Vagrant boxes, install Vagrant with `./vagrant`.
