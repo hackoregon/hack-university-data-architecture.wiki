@@ -20,6 +20,7 @@ If we want these projects to be something useful beyond this cycle, we will need
 * Encourage people to post in the General channel if they are starting to work on a module that might be of interest to others.  If it makes sense, create a new channel.  There's a danger of creating too many channels though.
 
 
+
 ## Detailed Spring 2016 Observations for Behind the Curtain
 
 ### General observations
