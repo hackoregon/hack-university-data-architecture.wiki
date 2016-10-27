@@ -26,6 +26,8 @@
 
 ## Work So Far
 
+### Diagrams
+
 ![High-Level Milestones](https://cdn.rawgit.com/wiki/hackoregon/hack-university-data-architecture/milestone-diagram.svg)
 
 ### Answers to Questions above
