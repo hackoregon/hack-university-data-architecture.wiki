@@ -13,10 +13,12 @@
 * produce a generic high-level project milestone diagram, showing milestone dependencies
 * produce a templated lower-level per-project diagram, breaking out each milestone from the high-level diagram
 
-## Ideas and Questions
+### Ideas and Questions
 
 * are diagrams useful on their own? do we need checklists?
+    * -> checklists should come in the form of trello (or some other project management platform)
 * what format should these diagrams live in? two formats: presentation vs editable?
+    * -> SVG can solve both issues
 * how about tracking progress?
     * is this important and useful to the majority of people?
     * what's a good way to keep the overhead low?
@@ -26,6 +28,6 @@
     * intended to help when questions are asked, but not get in the way when project requirements seem to point in another direction
 
 
-## Diagrams
+## Work So Far
 
 ![High-Level Milestones](https://cdn.rawgit.com/wiki/hackoregon/hack-university-data-architecture/milestone-diagram.svg)
