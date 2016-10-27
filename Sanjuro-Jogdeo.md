@@ -19,6 +19,7 @@ If we want these projects to be something useful beyond this cycle, we will need
 * Might be helpful to meeting in disciplinary teams, but there is a danger losing focus on project end-goals.  Maybe do this at the start of projects but split back into teams when projects become the priority
 * Encourage people to post in the General channel if they are starting to work on a module that might be of interest to others.  If it makes sense, create a new channel.  There's a danger of creating too many channels though.
 
+
 ## Detailed Spring 2016 Observations for Behind the Curtain
 
 ### General observations
@@ -28,7 +29,6 @@ If we want these projects to be something useful beyond this cycle, we will need
 * Because we had very little experience with React (in any of the projects), we were madly trying new things and changing directions a lot.  While this is natural and completely expected, as a junior, looking at code that is no longer used can be really confusing.  
 * We only got wireframes a couple/few weeks before presentation night, which wasn't enough to complete the front-end work that needed to be done.
 * Many of the teams, including ours, resorted to some pretty ugly hacks to get ready for presentation night.  Timelines and communication may have prevented this.
-
 
 ### Potential Improvements:
 * Clear custodial information for any hosted data/infrastructure, preferably with custody belonging to someone active in the current session.
