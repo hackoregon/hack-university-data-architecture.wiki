@@ -25,4 +25,11 @@ The scripts live in the repository <https://github.com/hackoregon/linux-laptop-s
 
         This will take a long time to run. The biggest piece is the entire LaTeX toolchain - `texlive-full`. So if you're not using R, don't install this.
     * GIS: Type `./gis` to install the GIS packages. This script will execute `postgres` first. Then it will install PostGIS, Q(uantum)GIS and GRASS. There are also many Python and R GIS packages available; if you need one, open an issue and I'll add it to the scripts.
-    * vagrant: If you're making or using Vagrant boxes, install Vagrant with `./vagrant`.
+    * Vagrant: If you're making or using Vagrant boxes, install Vagrant with `./vagrant`.
+    * VirtualBox: If you want to host virtual machines with VirtualBox, install it with `./virtualbox`. You will have a menu item added to start it.
+    * Virtual Machine Manager: The "native" Linux virtual machine hosting software is called Virtual Machine Manager. To install it, type `./virt-manager`. You will have a menu item added to start it.
+    * Docker hosting: If you want to run (or build) Docker images, install the Docker hosting with `./docker-hosting`. At the time of this writing it's not defined whether Hack Oregon will be using Docker. If we end up using it, I'll add more scripts to use the more advanced capabilities.
+
+## Todo
+1. Front-end tools: I'm not a front-end person so I have no idea what we'll need there. If there's something you want, file an issue and I'll add it.
+2. Django: The last I heard we'll be using Django for some projects. I am working through <https://www.amazon.com/Mastering-Django-Core-Complete-Guide-ebook/dp/B01KR6F4Z2> and can easily add install scripts if anyone wants them.
