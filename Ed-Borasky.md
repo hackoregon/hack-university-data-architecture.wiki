@@ -1,4 +1,5 @@
 Areas of expertise:
+
 1. Linux desktops, especially GNOME3
 2. R / RStudio / R Markdown
 3. PostgreSQL / PostGIS
@@ -7,6 +8,7 @@ Areas of expertise:
 6. Data analysis / visualization
 
 Areas of abject ignorance:
+
 1. Python
 2. Django
 3. React
