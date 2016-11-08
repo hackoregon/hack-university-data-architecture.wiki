@@ -12,6 +12,8 @@ Home page for the Hack University 2016 Strategic Open Data Architecture Course
 
 [10.24.16](Meeting Notes 2016 10 24)
 
+[11.07.16](Meeting Notes 2016 11 07)
+
 ## Task for 10.19.2016
 
 Produce a 1-page (maximum) project proposal.  The project should be something that can be accomplished by 1-3 DA team member in the remaining six weeks.   The only requirement is that it result in something that can be used to improve the upcoming Hack Oregon 2016-2017 projects.   Tools, services, infrastructure, team collaboration, technology evaluations, policy, process, documentation, best/worst practices, training/onboarding aids are all valid areas for attention.   Please prioritize your upcoming project and team needs, but please also attempt to identify improvements that could be used other projects either this season or in the future.
