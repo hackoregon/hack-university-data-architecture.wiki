@@ -34,7 +34,7 @@ The eventual intention is to flesh this list out into a more general set of comm
 ## Codebook Requirements
 
 - One codebook per table
-- Source of data clarified in header
+- Source of data clarified in header (with a link if available)
 - Description of table in header
 - For each column: a datatype, a description of the column, and some example values
 - If the values are difficult to parse and changing them is infeasible, value descriptions should be added
@@ -49,7 +49,7 @@ The `performance` table contains percentages of students that participated in pr
 
 #### Source
 
-The data are provided by the Oregon Department of Education (ODE).
+The data are provided by the Oregon Department of Education (ODE).  A direct link is unavailable.
 
 #### Columns
 
