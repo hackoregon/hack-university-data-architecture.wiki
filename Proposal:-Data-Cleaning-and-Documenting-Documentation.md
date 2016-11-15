@@ -158,4 +158,20 @@ Portland Police Bureau provided this data to the National Institute of Justice.
 - Description: The number of the census tract for the given CFS. 
 - Example values: 4200.0
 
+## Getting Started
+
+We will be using iPython utilizing the Pandas library to clean and manipulate the code for analysis.
+
+First import pandas.
+
+    import pandas as pd
+
+Note that we will now be using 'pd' throughout the code to reference pandas when calling pandas methods.
+
+We will now pull in the September excel file and save it as 'wb' for 'workbook'. We will then rename the columns to be more readable.
+
+    wb = pd.read_excel('data/Sep16/NIJ2016_SEP01_SEP30.xlsx')
+    wb.columns = ['category','call_groups','type','description','date','x_coord','y_coord','census']
+
+
 
