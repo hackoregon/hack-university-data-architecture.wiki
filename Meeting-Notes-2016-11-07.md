@@ -82,22 +82,28 @@ cat /var/log/httpd/access_log |\
 
 Extract bits from json with jq.
 
-    cat unknown | jq '.'
-    cat unknown | jq '.journal'
-    cat unknown | jq '.journal[1]'
-    cat unknown | jq '.journal[] | .type'
+```sh
+cat unknown | jq '.'
+cat unknown | jq '.journal'
+cat unknown | jq '.journal[1]'
+cat unknown | jq '.journal[] | .type'
+```
 
 Open this file with Graphviz.
 
-    digraph {
-        1 -> 2 -> 3 -> 4;
-        1 -> 3;
-        2 -> 4;
-    }
+```sh
+digraph {
+    1 -> 2 -> 3 -> 4;
+    1 -> 3;
+    2 -> 4;
+}
+```
 
 Make a cycle by adding an edge.
 
-    4 -> 1;
+```sh
+4 -> 1;
+```
 
 ## Parsing
 
