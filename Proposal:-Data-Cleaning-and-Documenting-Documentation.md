@@ -94,3 +94,68 @@ The data are provided by the Oregon Department of Education (ODE).  A direct lin
 - Data type: Numeric
 - Description: The percentage of students that met the proficiency score on the Science proficiency exam.
 - Example values: 100.0, 0.0, 95.4
+
+## Crime
+
+### Table: Sep-16
+
+#### Description
+
+The 'NIJ2016_SEP01_SEP30.xlsx' file contains Portland crime data information for September 2016. Each entry is a Call-For-Service (CFS) with information for each, such as crime type.
+
+#### Source 
+
+Portland Police Bureau provided this data to the National Institute of Justice. 
+[NIJ Crime Forecasting Challenge](http://www.nij.gov/funding/Pages/fy16-crime-forecasting-challenge.aspx#data)
+
+#### Columns
+
+`Category`
+
+- Data type: String
+- Description: The event type as defined by the crime forecasting challenge.
+- Example values: Burglary, Motor Vehicle Theft, Street Crimes, Other.
+
+`Call_Groups`
+
+- Data type: String
+- Description: Specific crime or suspected crime type.
+- Example values: Suspicious, Property Crime, Disorder, Person Crime, Property Crime, Traffic, Non Criminal/Admin
+
+`Type`
+
+- Data type: String
+- Description: Short code for Description column.
+- Example values: BURG, BURGP, PROWLP, ASSLT, ASSLTT, ASSLTW, DIST, DISTP, DISTW, GANG, ROB, ROBP, ROBW, SHOOT, SHOOTW, SHOTS, STAB, STABW, VICE, RSTLN, VEHREC, VEHST, VEHSTP
+
+`Description`
+
+- Data type: String
+- Description: Specific description of suspected crime.
+- Example values: "BURGLARY - COLD", "GANG RELATED", "VEHICLE RECOVERED"
+
+`Date`
+
+- Data type: Timestamp
+- Description: The date of the CFS.
+- Example values: '2016-09-01 00:00:00'
+
+`X_coord`
+
+- Data type: float
+- Description: The longitude value of the location of the CFS with the decimal point removed.
+- Example values: 7624094
+
+`Y_coord`
+
+- Data type: float
+- Description: The latitude value for the location of the CFS with the decimal point removed.
+- Example values: 709457
+
+`Census`
+
+- Data type: float
+- Description: The number of the census tract for the given CFS. 
+- Example values: 4200.0
+
+
