@@ -31,42 +31,54 @@ Wanted to talk about three different things I've done:
 
 Are disk blocks missing?
 
-```shell
+```sh
 ls -l unknown
 wc -c unknown
 ```
 
 Are there lines?  What kind of lines?
 
-    od -c unknown | less
+```sh
+od -c unknown | less
+```
 
 Are there multi-byte characters?
 
-    wc -c unknown
-    wc -m unknown
+```sh
+wc -c unknown
+wc -m unknown
+```
 
 Does file recognize it?
 
-    file unknown
+```sh
+file unknown
+```
 
 Do any strings look familiar?
 
-    strings unknown
+```sh
+strings unknown
+```
 
 Where there are duplicates, count them
 
-    cat unknown | sort | uniq -c | sort -n
+```sh
+cat unknown | sort | uniq -c | sort -n
+```
 
 Where things appear in spurts, plot them
 
-    cat /var/log/httpd/access_log |\
-        perl -e '
-            while () {
-                for(1..100) {
-                    print "\" if (<> =~ /googlebot/)
-                } print "\n"
-            }' | \
-        less
+```sh
+cat /var/log/httpd/access_log |\
+    perl -e '
+        while () {
+            for(1..100) {
+                print "\" if (<> =~ /googlebot/)
+            } print "\n"
+        }' | \
+    less
+```
 
 Extract bits from json with jq.
 
