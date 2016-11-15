@@ -31,8 +31,10 @@ Wanted to talk about three different things I've done:
 
 Are disk blocks missing?
 
-    ls -l unknown
-    wc -c unknown
+```bash
+ls -l unknown
+wc -c unknown
+```
 
 Are there lines?  What kind of lines?
 
