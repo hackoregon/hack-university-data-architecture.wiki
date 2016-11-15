@@ -31,7 +31,7 @@ Wanted to talk about three different things I've done:
 
 Are disk blocks missing?
 
-```sh
+```shell
 ls -l unknown
 wc -c unknown
 ```
