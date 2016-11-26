@@ -19,3 +19,5 @@ A fundamental component of Hack Oregon has been the use of geospatial informatio
 * Which teams (if any) have GIS expertise?
 * What does the UI group need to generate geospatial visualizations?  Are shapefiles embedded in PostGIS enough?  
 
+
+
